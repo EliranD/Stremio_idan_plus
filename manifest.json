@@ -1,0 +1,12 @@
+{
+  "id": "il.idanplus",
+  "version": "1.0.0",
+  "name": "עידן+ לייב ישראלי",
+  "description": "ערוצי טלוויזיה ישראליים + תחנות רדיו",
+  "types": ["tv", "channel"],
+  "resources": ["catalog", "stream"],
+  "catalogs": [
+    { "type": "tv", "id": "idanplus.livetv", "name": "עידן פלוס - ערוצים חיים" },
+    { "type": "channel", "id": "idanplus.radio", "name": "תחנות רדיו ישראליות" }
+  ]
+}

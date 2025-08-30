@@ -1,0 +1,9 @@
+{
+  "name": "idanplus-addon",
+  "version": "1.0.0",
+  "description": "Stremio addon עם ערוצי עידן פלוס",
+  "main": "index.js",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.0.0"
+  }
+}
